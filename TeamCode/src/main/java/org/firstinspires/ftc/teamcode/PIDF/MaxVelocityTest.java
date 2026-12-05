@@ -1,5 +1,6 @@
 package org.firstinspires.ftc.teamcode.PIDF;
 
+import com.qualcomm.robotcore.eventloop.opmode.Disabled;
 import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 import com.qualcomm.robotcore.hardware.DcMotor;
@@ -7,6 +8,8 @@ import com.qualcomm.robotcore.hardware.DcMotorEx;
 
 
 //vertical 2 2700 max velocity
+@Disabled
+
 @TeleOp(name="Max Velocity Test")
 public class MaxVelocityTest extends LinearOpMode {
 //Motor Variables
